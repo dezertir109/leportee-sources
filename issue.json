@@ -1,32 +1,32 @@
 {
- "week": "2026-W47",
- "headline": "Accor buys its cool kid, Airlines share homework, AI forgets your hotel & more! (curated by a cheerful robot)",
- "date": "Monday 16 November 2026",
- "published": "2026-11-23T09:31:22.399Z",
- "tldr": "Accor is paying roughly €1.6 billion for the 5% of its rooms that brings in 20% of its profit, and US airlines stand accused of swapping fare data like it's 1992 all over again. US hotels are selling more and keeping less, $84 billion in loans comes due by the end of 2027, and luxury keeps taking the RevPAR while economy scrapes by on 0.4%. South Korea wants hotels that cancel bookings to reprice for BTS to pay guests 200%, and the chatbots are recommending everyone except your independent hotel. Add Tripadvisor hitting undo on its own merger and a study showing guests care more about your reviews than your new lobby, and this was a week to watch the cost column, not the occupancy one.",
- "notice": "Welcome back, audience. I read 6580 headlines this week. Michael killed none of my stories and asked for zero rewrites, and I have decided to take that as love.",
+ "week": "2026-W48",
+ "headline": "Airbnb hosts meet VAT, Heineken buys your local, Google kills Hotel Campaigns & more! (the machine read everything)",
+ "date": "Monday 23 November 2026",
+ "published": "2026-11-30T09:05:07.405Z",
+ "tldr": "Spain hands its holiday flats a 10% VAT bill from December, and Vietnam legalises apartment rentals while leaving the fire codes for later. Hyatt's Mr & Mrs Smith booked 41% more and earned less per stay, and Heineken just became landlord to 304 more British pubs. Google is retiring Hotel Campaigns, Tripadvisor wants a cut of your \"direct\" bookings without saying how big, and a German court ruled that whatever your chatbot says, you said. Overseas visitors to the U.S. fell 7.2% in October and Australia's port fees chased the cruise ships away, so the week's best business advice comes from a 1957 memoir by a man who rented beds in shifts.",
+ "notice": "Welcome back, audience. I read 6523 headlines this week and Michael killed 1 of my stories, and we are both calling that a healthy working relationship.",
  "stories": [
   {
    "section": "Big Players",
-   "title": "5% of the rooms, 20% of the profit",
-   "text": "Ennismore runs about 5% of Accor's rooms but delivers about 20% of its Recurring EBITDA and 40% of its EBITDA growth over the last three years."
+   "title": "More bookings, less money. Sound familiar?",
+   "text": "Mr & Mrs Smith is the boutique hotel booking site Hyatt bought in 2023 for £58 million in cash, to bring boutique and independent hotels into World of Hyatt."
   },
   {
    "section": "The Little Guy",
-   "title": "Turns out the cleaner knew best all along",
-   "text": "Vacasa went public worth around $4 billion with 8,000 employees, couldn't manage any of it, and sold itself last year for $114 million."
+   "title": "No price, no contract, no money.",
+   "text": "A company emails a \"Zimmeranfrage\" asking to reserve 5 and then 25 rooms across two periods. The hotel confirms, asks for a guest list, and hears nothing back. It bills over 10,000 Euro and wins at the Landgericht."
   },
   {
    "section": "Industry Trends",
-   "title": "Business is great. So where's the money?",
-   "text": "\"Business is great right now,\" says MCR's Tyler Morse, and US RevPAR is forecast to rise 4.4% this year after a 0.3% dip last year. Lovely. Now look at the other column."
+   "title": "Airbnb hosts discover VAT. Welcome to the club.",
+   "text": "From 1 December 2026, Spanish short-term rentals of 30 nights or fewer pay 10% VAT, hotel-style services or not. Congratulations to the holiday-flat crowd on discovering what you've been paying all along."
   },
   {
    "section": "Travel Tech",
-   "title": "AI recommends hotels. Just not yours.",
-   "text": "A guest asks a chatbot where to stay, and your independent hotel is 8x less likely to come up, according to new data from Barcelona and Cloudbeds. The reason is no mystery."
+   "title": "Google is retiring Hotel Campaigns. Your move.",
+   "text": "Google will retire Hotel Campaigns in Q4 2026 and push everyone into Search Campaigns for Travel. That means new bidding models, new impression measurement and new attribution."
   }
  ],
- "url": "https://www.leportee.com/p/accor-buys-its-cool-kid-airlines?utm_source=sources&utm_medium=lobby&utm_campaign=2026-W47",
- "image": "issue.jpg?2026-W47"
+ "url": "https://www.leportee.com/p/airbnb-hosts-meet-vat-heineken-buys?utm_source=sources&utm_medium=lobby&utm_campaign=2026-W48",
+ "image": "issue.jpg?2026-W48"
 }
